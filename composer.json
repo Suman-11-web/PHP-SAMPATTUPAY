@@ -1,0 +1,22 @@
+{
+  "name": "sampattupay/php-woocommerce-starter",
+  "description": "Official SampattuPay PHP 8.2 zero-dependency cURL checkout, hash_equals HMAC-SHA256 webhook verifier, and HPOS-ready WooCommerce plugin.",
+  "type": "project",
+  "license": "MIT",
+  "require": {
+    "php": ">=8.2",
+    "ext-curl": "*",
+    "ext-hash": "*",
+    "ext-json": "*"
+  },
+  "autoload": {
+    "psr-4": {
+      "SampattuPay\\": "src/"
+    }
+  },
+  "scripts": {
+    "start": "php -S 127.0.0.1:8080 -t public",
+    "test": "php tests/run_tests.php",
+    "lint": "find src public tests woocommerce-plugin -name '*.php' -exec php -l {} +"
+  }
+}

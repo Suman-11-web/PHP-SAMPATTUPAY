@@ -1,0 +1,7 @@
+.env
+.env.local
+storage/*.json
+vendor/
+*.zip
+.DS_Store
+.phpunit.result.cache
